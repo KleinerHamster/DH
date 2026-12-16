@@ -41,3 +41,14 @@
 | `places` | 70 | 91 | 56,5 % |
 | `dating_text` | 68 | 93 | 57,8 % |
 | `uploader` | 161 | 0 | 0 % |
+
+#### Ручная проверка пяти строк
+Для ручной проверки были взяты первые пять строк.
+Проверялись поля места и датировка объекта
+| file_title | что проверяли | значение при чтении | значение программы | совпало |
+|---|---|---|---|---|
+| File:2018 Ashurbanipal - Nineveh.jpg | место, датировка | Nineveh (из названия); - | Nineveh; - | да |
+| File:2018 Ashurbanipal - Siege of Hamanu.jpg | место, датировка | —; - | —; - | да |
+| File:A procession of Assyrian soldiers, military campaign in osuthern Iraq. From Ninevah, Iraq. 640 620 BCE. British Museum.jpg | место, датировка | Nineveh (из названия); 640 620 BCE  (из названия)| Nineveh; 620 BCE | частино, так как в название подразумивался период между 640-620 BCE |
+| File:Amuleto de Lamashtu, British Museum.jpg | место, датировка | —; - | —; - | ошибка при заполнение пользователя даты, вместо даты загрузки, указана дата объекта |
+| File:An Assyrian offering (53708050095).jpg | место, датировка | —; - | —; - | да |
